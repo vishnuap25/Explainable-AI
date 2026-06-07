@@ -1,0 +1,13 @@
+tensorflow
+numpy
+matplotlib
+scikit-learn
+ipykernel
+
+transformers
+seaborn
+opencv-python
+captum
+torchvision
+tf-explain
+tensorflow-hub\n
